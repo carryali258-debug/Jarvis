@@ -1,0 +1,24 @@
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent" android:layout_height="match_parent"
+    android:orientation="vertical" android:padding="20dp" android:background="#050B16">
+    <TextView android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:text="J.A.R.V.I.S" android:textColor="#5DE1FF" android:textSize="30sp"
+        android:letterSpacing="0.18" android:gravity="center" android:paddingTop="12dp" />
+    <TextView android:id="@+id/status" android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:text="ONLINE • اردو وائس اسسٹنٹ" android:textColor="#8CAFC5" android:gravity="center"
+        android:padding="8dp" />
+    <TextView android:id="@+id/answer" android:layout_width="match_parent" android:layout_height="0dp"
+        android:layout_weight="1" android:text="السلام علیکم! میں JARVIS ہوں۔ مجھ سے اردو میں بات کریں۔\n\nAPI سیٹ کرنے کے لیے Settings دبائیں۔"
+        android:textColor="#E5F7FF" android:textSize="18sp" android:gravity="top"
+        android:padding="16dp" android:background="#0B1A2B" />
+    <EditText android:id="@+id/question" android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:hint="اپنا سوال لکھیں…" android:textColor="#FFFFFF" android:textColorHint="#7893A8"
+        android:singleLine="true" android:inputType="textCapSentences" android:padding="12dp" />
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal">
+        <Button android:id="@+id/ask" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:text="ASK" />
+        <Button android:id="@+id/mic" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:text="🎙 TALK" />
+        <Button android:id="@+id/settings" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:text="SETUP" />
+    </LinearLayout>
+    <Button android:id="@+id/wake" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="SAY ‘JARVIS’ TO ACTIVATE" />
+    <Button android:id="@+id/apps" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="OPEN PHONE APP / GOOGLE SEARCH" />
+</LinearLayout>
